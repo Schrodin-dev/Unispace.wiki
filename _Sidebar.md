@@ -1,0 +1,30 @@
+## Configuration
+- Ajouter un compte mail
+
+## Base de données
+- Généralités sur la base de données
+- Année universitaire
+- Parcours
+- Classe 
+- Groupe
+- Utilisateur
+- Ressource
+- Contenu de cours
+- Travail de groupe
+- Note
+
+## Backend
+- Généralités sur le backend
+- Gestion des droits utilisateurs
+- Vérification des comptes utilisateurs par email
+- Mot de passe oublié
+- Calcul des moyennes
+- Les devoirs et les contenus de cours
+- Les groupes de travail
+- Récupération des informations de cours
+
+## Frontend
+- Généralités sur le frontend
+- Page d'accueil
+- Gestion des thèmes
+- L'affichage de l'emploi du temps
