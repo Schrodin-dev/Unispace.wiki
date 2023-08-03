@@ -30,3 +30,6 @@
 - Page d'accueil
 - Gestion des thèmes
 - L'affichage de l'emploi du temps
+
+## Divers
+- Lien entre le backend et le frontend (API)
