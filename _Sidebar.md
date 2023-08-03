@@ -1,7 +1,7 @@
 - [Introduction](Home)
 
 ## Configuration
-- Ajouter un compte mail
+- [Ajouter un serveur mail](Ajouter un serveur mail)
 
 ## Base de données
 - Généralités sur la base de données
