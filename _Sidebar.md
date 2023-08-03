@@ -1,4 +1,4 @@
-- [Introduction](test)
+- [Introduction](Home)
 
 ## Configuration
 - Ajouter un compte mail
