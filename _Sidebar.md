@@ -4,7 +4,7 @@
 - [Ajouter un serveur mail](Ajouter-un-serveur-mail)
 
 ## Base de données
-- Généralités sur la base de données
+- [Généralités sur la base de données](G%C3%A9n%C3%A9ralit%C3%A9s-sur-la-base-de-donn%C3%A9es)
 - Année universitaire
 - Parcours
 - Classe 
