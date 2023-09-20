@@ -2,6 +2,8 @@ La base de données est entièrement générée et administrée à l'aide de l'O
 
 Vous pouvez voir ci-dessous le modèle entité/association correspondant à la base de données. Celui-ci est détaillé dans la suite de la page.
 ![modeleEA](https://github.com/Schrodin-dev/Unispace/assets/58651523/51bdc2a3-659d-48b8-b894-20494539b000)
+
+Classes et comptes
 ---
 Commençons par nous intéresser au système de classes et de comptes.
 ![système des classes et utilisateurs](https://github.com/Schrodin-dev/Unispace/assets/58651523/f9a24828-2735-46f1-8a2e-9986318a399e)
@@ -16,5 +18,7 @@ Il est possible qu'une même classe soit divisée en groupes plus petits. Par ex
 Dans le cas où la classe n'est pas divisée en plusieurs groupes, alors on ne crée qu'un seul groupe.
 
 Enfin, les différents utilisateurs sont inscrits dans un unique groupe.
+
+Contenu des cours et travail à faire
 ---
 (todo)
